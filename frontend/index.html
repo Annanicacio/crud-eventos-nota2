@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Gerenciamento de Eventos Acadêmicos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Cadastro de Eventos & Projetos</h1>
+
+  <form id="form-projeto">
+    <input type="hidden" id="projeto-id">
+
+    <label>
+      Nome do Projeto:
+      <input type="text" id="nome_projeto" required placeholder="Ex: Maratona de Programação">
+    </label>
+
+    <label>
+      Professor Responsável:
+      <input type="text" id="professor_responsavel" required placeholder="Ex: Prof. Ivan Pires">
+    </label>
+
+    <label>
+      Categoria do Evento:
+      <select id="categoria_id" required>
+        <option value="" disabled selected>Selecione uma categoria...</option>
+        <option value="1">Iniciação Científica (Extensão)</option>
+        <option value="2">Projeto de Extensão (Extensão)</option>
+        <option value="3">Projeto de Horas Complementares (Horas)</option>
+        <option value="4">Palestras (Horas)</option>
+        <option value="5">Eventos Culturais (Cultural)</option>
+      </select>
+    </label>
+
+    <div class="botoes">
+      <button type="submit" id="btn-salvar">Salvar Projeto</button>
+      <button type="button" id="btn-cancelar" hidden>Cancelar</button>
+    </div>
+  </form>
+
+  <div class="busca-container">
+    <h3>Filtrar por ID</h3>
+    <div class="busca-inputs">
+      <input type="number" id="busca-id" placeholder="Digite o ID do projeto...">
+      <button type="button" id="btn-buscar">Buscar</button>
+      <button type="button" id="btn-limpar-busca">Limpar Filtro</button>
+    </div>
+  </div>
+
+  <h2>Projetos e Atividades Cadastradas</h2>
+  <table id="tabela-eventos">
+    <thead>
+      <tr>
+        <th>ID</th>
+        <th>Nome do Projeto</th>
+        <th>Professor Responsável</th>
+        <th>Categoria</th>
+        <th>Tipo</th>
+        <th>Ações</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
